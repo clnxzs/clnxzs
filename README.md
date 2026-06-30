@@ -9,7 +9,7 @@ Sunt un dezvoltator web orientat pe performanță și pe crearea de interfețe g
 
 ---
 
-## 🛠️ Setul de Unelte (Tech Stack)
+## 🛠️ Tech Stack
 
 ### 💻 Frontend & Frameworks
 * **React.js** ⚛️ (State management avansat, randare dinamică în timp real)
